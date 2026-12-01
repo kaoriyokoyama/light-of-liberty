@@ -1,1 +1,31 @@
-{"dependencies":{"@prisma/composer":"latest","@prisma/composer-prisma-cloud":"latest"},"description":"自由之光 · Light of Liberty — bilingual (Chinese/English) website promoting democracy, freedom, the rule of law and human rights. Static single-page site served by a tiny Bun server on Prisma Compute.","devDependencies":{"prisma":"latest","typescript":"^5.9.0"},"name":"light-of-liberty","private":true,"scripts":{"build":"bun build src/server.ts --target=bun --outfile dist/server.mjs","deploy":"npm run build && npx prisma deploy","dev":"prisma dev","start":"bun dist/server.mjs"},"type":"module","version":"1.0.0"}
+{
+  "dependencies": {
+    "@prisma/composer": "latest",
+    "@prisma/composer-prisma-cloud": "latest",
+    "@prisma/orm-postgres": "8.0.0-rc.25",
+    "effect": "4.1.4",
+    "pg": "^8.22.0"
+  },
+  "description": "自由之光 · Light of Liberty — bilingual (Chinese/English) website promoting democracy, freedom, the rule of law and human rights. Static single-page site served by a tiny Bun server on Prisma Compute.",
+  "devDependencies": {
+    "@types/pg": "^8.20.0",
+    "prisma": "latest",
+    "typescript": "^5.9.0"
+  },
+  "name": "light-of-liberty",
+  "private": true,
+  "scripts": {
+    "build": "bun build src/server.ts --target=bun --outfile dist/server.mjs",
+    "deploy": "npm run build && npx prisma deploy",
+    "dev": "prisma dev",
+    "start": "bun dist/server.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0",
+  "overrides": {
+    "@effect/platform-bun": "4.1.4",
+    "@effect/platform-node": "4.1.4",
+    "@effect/platform-node-shared": "4.1.4",
+    "effect": "4.1.4"
+  }
+}
